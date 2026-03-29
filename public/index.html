@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Transcript Collector</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>YouTube Transcript Collector</h1>
+      <p>Wklej link do filmu YouTube, a transkrypt pojawi się jako nowy wiersz w tabeli.</p>
+
+      <form id="transcript-form">
+        <input id="youtube-url" type="url" placeholder="https://www.youtube.com/watch?v=..." required />
+        <button type="submit">Pobierz transkrypt</button>
+      </form>
+
+      <p id="message" class="message" aria-live="polite"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Video ID</th>
+            <th>Status</th>
+            <th>Język</th>
+            <th>Transkrypt</th>
+          </tr>
+        </thead>
+        <tbody id="transcripts-body"></tbody>
+      </table>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
